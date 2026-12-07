@@ -90,7 +90,7 @@ repos:
             --no-strict-optional,
           ]
   - repo: https://github.com/psf/black
-    rev: 26.10.1 # frozen: 23.3.0
+    rev: 26.12.0 # frozen: 23.3.0
     hooks:
       - id: black
   # Golang-related hooks
@@ -114,6 +114,6 @@ repos:
       - id: tfsec
   # Docker-related hooks
   - repo: https://github.com/hadolint/hadolint
-    rev: 2eece55955ced00200be9729e9728cb7dacca505 # frozen: v2.15.1
+    rev: 362774a60f0f9bec4aabb7c6c367a7c40630ee00 # frozen: v2.16.1
     hooks:
       - id: hadolint-docker
